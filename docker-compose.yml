@@ -37,7 +37,7 @@ services:
 
   seq:
     <<: *hardening
-    image: datalust/seq:2025.2
+    image: datalust/seq:2026.2.17959
     environment:
       ACCEPT_EULA: "Y"
       SEQ_FIRSTRUN_ADMINPASSWORD: ${SEQ_ADMIN_PASSWORD:?set SEQ_ADMIN_PASSWORD in .env}
